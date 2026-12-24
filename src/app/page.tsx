@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import { ChevronDownIcon, ArrowRightIcon } from '@heroicons/react/24/outline';
 import { ArrowTrendingUpIcon, UsersIcon, BookOpenIcon, RocketLaunchIcon, SparklesIcon } from '@heroicons/react/24/solid';
+import CopyrightYear from './copyright-year';
 
 const HomePage = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -322,7 +323,7 @@ const HomePage = () => {
       <footer className="py-8 border-t border-slate-800 bg-slate-950">
         <div className="container mx-auto px-4 text-center">
           <p className="text-slate-400">
-            © 2024 Emily Dempsey. All rights reserved. Building the future, one Bitcoin at a time.
+            © <CopyrightYear /> Emily Dempsey. All rights reserved. Building the future, one Bitcoin at a time.
           </p>
         </div>
       </footer>
